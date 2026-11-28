@@ -1,6 +1,6 @@
 {
   "device_id": "ADMINISTRATOR",
-  "updated_at": "2026-11-28T17:47:56.689425+00:00",
+  "updated_at": "2026-11-28T18:17:56.698603+00:00",
   "recent_5h_first_at": "2026-11-28T15:12:33+00:00",
   "last_5h": {
     "requests": 55,
@@ -49,18 +49,6 @@
     }
   },
   "last_24h_by_hour": {
-    "2026-11-27T17:00:00Z": {
-      "requests": 12,
-      "input": 33435,
-      "output": 8361,
-      "cache": 2236462
-    },
-    "2026-11-27T18:00:00Z": {
-      "requests": 6,
-      "input": 16166,
-      "output": 7457,
-      "cache": 1207797
-    },
     "2026-11-27T22:00:00Z": {
       "requests": 75,
       "input": 405658,
