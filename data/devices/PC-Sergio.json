@@ -1,6 +1,6 @@
 {
   "device_id": "PC-Sergio",
-  "updated_at": "2026-12-04T10:24:59.346716+00:00",
+  "updated_at": "2026-12-04T10:54:59.350969+00:00",
   "last_5h": {
     "requests": 119,
     "input_tokens": 1803014,
@@ -60,12 +60,6 @@
     }
   },
   "last_24h_by_hour": {
-    "2026-12-03T10:00:00Z": {
-      "requests": 27,
-      "input": 83302,
-      "output": 31700,
-      "cache": 5590844
-    },
     "2026-12-03T11:00:00Z": {
       "requests": 118,
       "input": 731757,
