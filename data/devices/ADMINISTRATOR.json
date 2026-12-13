@@ -1,6 +1,6 @@
 {
   "device_id": "ADMINISTRATOR",
-  "updated_at": "2026-12-13T18:47:57.024557+00:00",
+  "updated_at": "2026-12-13T19:17:57.028331+00:00",
   "recent_5h_first_at": null,
   "last_5h": {
     "requests": 0,
@@ -30,12 +30,6 @@
     }
   },
   "last_24h_by_hour": {
-    "2026-12-12T18:00:00Z": {
-      "requests": 5,
-      "input": 42801,
-      "output": 10428,
-      "cache": 115814
-    },
     "2026-12-12T20:00:00Z": {
       "requests": 4,
       "input": 44111,
