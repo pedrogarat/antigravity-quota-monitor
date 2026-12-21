@@ -1,7 +1,7 @@
 {
   "devices": {
     "PC-Sergio": {
-      "updated_at": "2026-12-18T12:24:59.587053+00:00",
+      "updated_at": "2026-12-21T07:25:10.663901+00:00",
       "file": "data/devices/PC-Sergio.json"
     },
     "ADMINISTRATOR": {
@@ -9,5 +9,5 @@
       "file": "data/devices/ADMINISTRATOR.json"
     }
   },
-  "last_sync": "2026-12-21T06:08:47.330132+00:00"
+  "last_sync": "2026-12-21T07:25:10.663901+00:00"
 }
